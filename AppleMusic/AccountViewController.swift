@@ -2,7 +2,7 @@
 //  AccountViewController.swift
 //  AppleMusic
 //
-//  Created by ZhiFei on 2017/12/21.
+//  Created by project contributors on 2017/12/21.
 //  Copyright © 2017年 ZhiFei. All rights reserved.
 //
 

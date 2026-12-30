@@ -2,7 +2,7 @@
 //  MPMediaLibraryQueue.swift
 //  Pods
 //
-//  Created by ZhiFei on 2018/5/14.
+//  Created by project contributors on 2018/5/14.
 //
 
 import Foundation

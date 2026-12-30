@@ -2,7 +2,7 @@
 //  ZFMediaPlayerManager+SetupViewController.swift
 //  
 //
-//  Created by ZhiFei on 2017/11/17.
+//  Created by project contributors on 2017/11/17.
 //  Copyright © 2017年 ZhiFei. All rights reserved.
 //
 

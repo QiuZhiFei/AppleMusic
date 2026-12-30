@@ -2,7 +2,7 @@
 //  Array+ZFKit.swift
 //  
 //
-//  Created by zhifei on 16/6/1.
+//  Created by project contributors on 16/6/1.
 //  Copyright © 2016年 Douban Inc. All rights reserved.
 //
 

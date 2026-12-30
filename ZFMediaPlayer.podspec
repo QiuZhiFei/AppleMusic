@@ -55,11 +55,6 @@ Pod::Spec.new do |s|
   #  profile URL.
   #
 
-  s.author             = { "zhifei" => "qiuzhifei521@gmail.com" }
-  # Or just: s.author    = "zhifei"
-  # s.authors            = { "zhifei" => "qiuzhifei521@gmail.com" }
-  # s.social_media_url   = "http://twitter.com/zhifei"
-
   # ――― Platform Specifics ――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
   #
   #  If this Pod runs only on iOS or OS X, then specify the platform and

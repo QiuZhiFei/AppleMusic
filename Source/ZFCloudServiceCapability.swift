@@ -2,7 +2,7 @@
 //  ZFCloudServiceCapability.swift
 //  Pods
 //
-//  Created by ZhiFei on 2017/12/14.
+//  Created by project contributors on 2017/12/14.
 //
 
 import Foundation
