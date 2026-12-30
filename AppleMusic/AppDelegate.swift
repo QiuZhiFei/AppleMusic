@@ -2,7 +2,7 @@
 //  AppDelegate.swift
 //  AppleMusic
 //
-//  Created by project contributors on 2017/12/1.
+//  Created by ZhiFei on 2017/12/1.
 //  Copyright © 2017年 ZhiFei. All rights reserved.
 //
 

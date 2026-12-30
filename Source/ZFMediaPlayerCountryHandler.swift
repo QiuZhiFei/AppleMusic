@@ -2,7 +2,7 @@
 //  ZFMediaPlayerCountryHandler.swift
 //  Pods
 //
-//  Created by project contributors on 2017/12/1.
+//  Created by ZhiFei on 2017/12/1.
 //
 
 import Foundation

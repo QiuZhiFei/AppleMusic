@@ -2,7 +2,7 @@
 //  MPMediaItem+ZFMediaPlayer.swift
 //  Pods
 //
-//  Created by project contributors on 2017/12/11.
+//  Created by ZhiFei on 2017/12/11.
 //
 
 import Foundation
